@@ -18,12 +18,13 @@ Comparatively, I can say that python 3 is faster than python 2.
 
 
 2. Write a python program for the following:
-–Input the string “Python” as a list of characters from console, delete at least 2 characters, reverse the resultant string and print it.
-•	Sample input:
-•	Python
-•	Sample output:
-•	ntyp
-Solution:  Code:
+–Input the string “Python” as a list of characters from the console, delete at least 2 characters, reverse the resultant string and print it.
+•Sample input:
+•Python
+•Sample output:
+•ntyp
+Solution:  
+Code:
 #!/usr/bin/python
 s = "python"
 n = len(s)
@@ -41,7 +42,8 @@ A = s [0: n-2]. By printing the variable ‘a’ I got the result.
 •Sample output:
 •I love playing with pythons
 
-Solution:  Code:
+Solution: 
+Code:
 #!/usr/bin/python
 abc = "I love playing with python"
 x = abc.replace("python", "pythons")
